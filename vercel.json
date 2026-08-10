@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/opportunity-hub",
+      "destination": "https://opportunity-hub-demo.vercel.app/"
+    },
+    {
+      "source": "/opportunity-hub/:path*",
+      "destination": "https://opportunity-hub-demo.vercel.app/:path*"
+    }
+  ]
+}

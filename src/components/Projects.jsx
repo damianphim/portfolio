@@ -123,6 +123,7 @@ const projects = [
   },
   {
     title: 'Inclusify',
+    githubLink: 'https://github.com/damianphim/bias-mirror',
     description:
       'Full-stack browser extension that identifies and analyzes linguistic bias in academic documents, suggesting inclusive alternatives.',
     tags: ['OpenAI API', 'Supabase', 'JavaScript'],

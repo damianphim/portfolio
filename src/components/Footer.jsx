@@ -57,7 +57,7 @@ const Footer = () => {
         </a>
       </ContactItem>
       <ContactItem>
-        <a href="https://www.linkedin.com/in/damian-phimister-414106302/" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.linkedin.com/in/damian-phimister" target="_blank" rel="noopener noreferrer">
           <FaLinkedin />
         </a>
       </ContactItem>

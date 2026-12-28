@@ -3,6 +3,10 @@
 import React from 'react';
 import styled from 'styled-components';
 
+const ProjectsSection = styled.div`
+  container-type: inline-size;
+`;
+
 // Container for the projects section, using a responsive grid layout
 const ProjectsContainer = styled.div`
   display: grid;
@@ -10,6 +14,15 @@ const ProjectsContainer = styled.div`
   gap: 20px;
   padding: 50px 20px;
   background-color: transparent;
+
+  /* Four 300px cards, three gaps and the container padding. */
+  @container (min-width: 1300px) {
+    grid-template-columns: repeat(4, 1fr);
+
+    & > :nth-child(5) {
+      grid-column-start: 2;
+    }
+  }
 `;
 
 // Styled component for individual project cards
@@ -76,38 +89,49 @@ const SectionTitle = styled.h1`
 
 const projects = [
   {
-    title: 'AI Benchmarking Suite',
-    description:
-      'Production-ready benchmarking suite for comparing LLM performance across Anthropic Claude, Google Gemini, and Perplexity. Features real-time streaming metrics, cost tracking, RAG testing pipelines, citation quality analysis, and extended-thinking benchmarks.',
-    liveLink: 'https://ai-benchmarks-eight.vercel.app',
-    tags: ['React', 'Anthropic API', 'Gemini API', 'Perplexity', 'TypeScript'],
-  },
-  {
     title: 'Symbolos',
     description:
-      'Full-stack AI-powered academic planning tool with course search, scraped RateMyProfessor ratings, a proactive, conversational AI advisor, degree progress tracker, and statistical grade prediction.',
-    liveLink: 'https://ai-advisor-pi.vercel.app',
+      'Led a three-person engineering team building an academic planning platform for 100+ users. Students can search courses, track degree progress, and get personalized advising. I built PostgreSQL queries that let students search across 2,170 courses.',
+    liveLink: 'https://symbolos.ca',
     tags: ['React', 'FastAPI', 'PostgreSQL', 'Anthropic API', 'Pandas', 'Vercel'],
+  },
+  {
+    title: 'LLM API Benchmarking',
+    description:
+      'Collected 425 measurements across 11 LLM API endpoints to compare time to first token, throughput, and cost. Built an interactive dashboard and wrote 117 automated tests for the benchmarking suite.',
+    liveLink: 'https://ai-benchmarks-eight.vercel.app',
+    tags: ['Python', 'NumPy', 'pandas', 'Flask', 'Plotly', 'pytest'],
+  },
+  {
+    title: 'Opportunity Hub',
+    description:
+      'Built a dashboard for finding research programs, fellowships, internships, and grants in computer science and AI policy. An automated pipeline collects listings, removes duplicates, and sends a weekly digest.',
+    tags: ['JavaScript', 'Google Apps Script', 'Data pipelines'],
+  },
+  {
+    title: 'AccessPilot',
+    description:
+      'Built a VS Code extension that checks web code against WCAG accessibility guidelines with axe-core and suggests fixes directly in the editor.',
+    githubLink: 'https://github.com/damianphim/accesspilot',
+    tags: ['VS Code API', 'axe-core', 'React', 'OpenAI API', 'esbuild'],
+  },
+  {
+    title: 'Decoder-Only Transformer',
+    description:
+      'Implemented causal multi-head attention and decoder blocks from scratch using PyTorch tensor operations. Trained a character-level language model from random weights and measured prediction loss on held-out text.',
+    tags: ['Python', 'PyTorch', 'Scientific computing'],
   },
   {
     title: 'Inclusify',
     description:
       'Full-stack browser extension that identifies and analyzes linguistic bias in academic documents, suggesting inclusive alternatives.',
-    githubLink: 'https://github.com/damianphim/bias-mirror',
     tags: ['OpenAI API', 'Supabase', 'JavaScript'],
-  },
-  {
-    title: 'AccessPilot',
-    description:
-      'VS Code extension that promotes inclusive web design by auditing code against WCAG guidelines using axe-core and leveraging the OpenAI API to propose human-centered code improvements in a React-based WebView UI.',
-    githubLink: 'https://github.com/damianphim/accesspilot',
-    tags: ['VS Code API', 'React', 'OpenAI API', 'esbuild'],
   },
 ];
 
 const Projects = () => {
   return (
-    <div>
+    <ProjectsSection>
       <SectionTitle>Projects</SectionTitle>
     <ProjectsContainer>
       {projects.map((project, index) => (
@@ -132,7 +156,7 @@ const Projects = () => {
         </ProjectCard>
       ))}
     </ProjectsContainer>
-    </div>
+    </ProjectsSection>
   );
 };
 

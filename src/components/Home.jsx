@@ -49,7 +49,7 @@ const Home = () => {
       <HomeContainer id="home">
         <Section>
           <HomeTitle>Damian Phimister</HomeTitle>
-          <HomeDescription>A Computer Scientist</HomeDescription>
+          <HomeDescription>Computer Science B.S./M.S. Student at UMass Amherst</HomeDescription>
         </Section>
         <Section id="projects">
           <Projects />

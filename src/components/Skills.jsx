@@ -2,11 +2,10 @@
 
 import React from 'react';
 import styled from 'styled-components';
-import { FaReact, FaNodeJs, FaJava, FaDocker, FaGitAlt } from 'react-icons/fa';
+import { FaJava, FaDocker, FaGitAlt } from 'react-icons/fa';
 import { IoLogoJavascript, IoLogoPython } from 'react-icons/io';
-import { DiCss3, DiGithubBadge } from 'react-icons/di';
-import { SiCplusplus, SiTypescript, SiPostgresql, SiSupabase, SiVercel, SiFastapi } from 'react-icons/si';
-import { MdApi } from 'react-icons/md';
+import { DiGithubBadge } from 'react-icons/di';
+import { SiTypescript, SiPostgresql, SiFastapi } from 'react-icons/si';
 
 const SkillsContainer = styled.div`
   padding: 50px 20px;
@@ -62,48 +61,50 @@ const TextBadge = styled.div`
 
 const skillCategories = [
   {
-    label: 'Languages',
+    label: 'Programming',
     skills: [
-      { name: 'JavaScript', icon: <IoLogoJavascript /> },
-      { name: 'TypeScript', icon: <SiTypescript /> },
       { name: 'Python', icon: <IoLogoPython /> },
-      { name: 'C++', icon: <SiCplusplus /> },
-      { name: 'Java', icon: <FaJava /> },
-      { name: 'SQL', icon: <TextBadge>SQL</TextBadge> },
       { name: 'C', icon: <TextBadge>C</TextBadge> },
+      { name: 'Java', icon: <FaJava /> },
+      { name: 'TypeScript', icon: <SiTypescript /> },
+      { name: 'JavaScript', icon: <IoLogoJavascript /> },
+      { name: 'SQL', icon: <TextBadge>SQL</TextBadge> },
     ],
   },
   {
-    label: 'Frameworks & Libraries',
+    label: 'Scientific computing',
     skills: [
-      { name: 'React', icon: <FaReact /> },
-      { name: 'Node.js', icon: <FaNodeJs /> },
-      { name: 'FastAPI', icon: <SiFastapi /> },
-      { name: 'CSS', icon: <DiCss3 /> },
-      { name: 'Pandas', icon: <TextBadge>pd</TextBadge> },
       { name: 'NumPy', icon: <TextBadge>np</TextBadge> },
+      { name: 'pandas', icon: <TextBadge>pd</TextBadge> },
+      { name: 'PyTorch', icon: <TextBadge>PT</TextBadge> },
+      { name: 'Plotly', icon: <TextBadge>Plotly</TextBadge> },
     ],
   },
   {
-    label: 'Developer Tools',
-    skills: [
-      { name: 'Git', icon: <FaGitAlt /> },
-      { name: 'GitHub', icon: <DiGithubBadge /> },
-      { name: 'Docker', icon: <FaDocker /> },
-      { name: 'Vercel', icon: <SiVercel /> },
-      { name: 'CI/CD', icon: <TextBadge>CI/CD</TextBadge> },
-      { name: 'Linux', icon: <TextBadge>🐧</TextBadge> },
-    ],
-  },
-  {
-    label: 'Databases & APIs',
+    label: 'Data engineering',
     skills: [
       { name: 'PostgreSQL', icon: <SiPostgresql /> },
-      { name: 'Supabase', icon: <SiSupabase /> },
-      { name: 'Anthropic API', icon: <MdApi /> },
-      { name: 'OpenAI API', icon: <MdApi /> },
-      { name: 'Gemini API', icon: <MdApi /> },
-      { name: 'REST APIs', icon: <MdApi /> },
+      { name: 'FastAPI', icon: <SiFastapi /> },
+      { name: 'Data pipelines', icon: <TextBadge>ETL</TextBadge> },
+      { name: 'Data validation', icon: <TextBadge>✓</TextBadge> },
+    ],
+  },
+  {
+    label: 'Software engineering',
+    skills: [
+      { name: 'Git', icon: <FaGitAlt /> },
+      { name: 'Linux', icon: <TextBadge>🐧</TextBadge> },
+      { name: 'Docker', icon: <FaDocker /> },
+      { name: 'pytest', icon: <TextBadge>pytest</TextBadge> },
+      { name: 'CI/CD', icon: <TextBadge>CI/CD</TextBadge> },
+    ],
+  },
+  {
+    label: 'Technical management',
+    skills: [
+      { name: 'GitHub Projects', icon: <DiGithubBadge /> },
+      { name: 'Requirements definition', icon: <TextBadge>Req</TextBadge> },
+      { name: 'Release planning', icon: <TextBadge>Rel</TextBadge> },
     ],
   },
 ];
